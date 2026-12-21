@@ -756,7 +756,7 @@ Partytown is a lazy-loaded library to help relocate resource-intensive scripts i
 ## PWA
 
 * [Additional GraphQL endpoints for Magento 2](https://github.com/yireo/Yireo_AdditionalEndpointsGraphQl) - Additional endpoints for loading information through GraphQL.
-* [Daffodil](https://next.daff.io/) - A multi-platform frontend toolkit that intends to improve developer workflow when writing a frontend for online stores.
+* [Daffodil](https://www.daff.io/) - A multi-platform frontend toolkit that intends to improve developer workflow when writing a frontend for online stores.
 * [Fallback Studio](https://github.com/Jordaneisenburger/fallback-studio) - Magento 2 PWA fallback wrapper to easily create custom theme's on top of pwa-studio (deprecated)
 * [GraphCommerce](https://www.graphcommerce.org/) - An open-source front-end framework used for building Magento 2 PWA storefronts in React and Next.js.
 * [GravDept’s PWA Studio Manuals](https://manuals.gravitydept.com/frameworks/magento-pwa-studio)
