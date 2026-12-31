@@ -779,6 +779,7 @@ Quickies & Tutorials,,Automatically create Magento's csp_whitelist.xml file,http
 Quickies & Tutorials,Mage-OS,Mage-OS migration shell script,https://gist.github.com/peterjaap/35854ea3bb470c8ac03275f042496026,This script can be used to move from Magento Community Edition to Mage-OS. It updates your composer.json file and your local patches.
 Quickies & Tutorials,,Magento 2 BFCache Patches,https://github.com/GrimLink/magento-patch-bfcache,A repository providing a collection of patches to enable and optimise Back/Forward Cache (BFCache) support in Magento 2. The patches are based on the work from Magento 2 PR #40750.
 Quickies & Tutorials,,Magento 2.4.8 Image Cache Map,https://gist.github.com/henkvalk/99429e8831596ef464af00522aff627c,Fix for Magento 2.4.8 images not showing after deploy: a script that renames every product image cache directory instead of resizing the whole catalog.
+Quickies & Tutorials,,Trace Magento 2 URL rewrites by store view,https://quicksummit.net/magento-url-rewrites,Trace a 301 chain across public paths and distinguish a 302 redirect from an internal rewrite.
 Podcasts,English,The JetRails Podcast,https://jetrails.com/podcast/,The JetRails Podcast for the Ecommerce Community
 Podcasts,English,MageTalk,https://magetalk.com/,A Magento Podcast
 Podcasts,English,Core of Commerce,https://twitter.com/CoreOfCommerce,Core of Commerce equips you with cutting-edge knowledge to help you achieve and exceed your digital commerce goals
