@@ -208,6 +208,7 @@ Extensions,,ElasticSuite for Magento 2,https://github.com/Smile-SA/elasticsuite,
 Extensions,,Magento 2 bash completion,https://github.com/yvoronoy/magento2-bash-completion,This plugin adds autocompletion for Magento 2 CLI Sub Commands and their Options
 Extensions,,Magento 2 Bash Install/Restore Script,https://github.com/yvoronoy/m2install,A script designed to simplify the installation process of Magento 2 and rapid deployment of merchant code and DB dumps.
 Extensions,,Magento 2 Cron Job Manager,https://github.com/Ethan3600/magento2-CronjobManager,A Cron Job Manager Module by Ethan Yehuda
+Extensions,,KramKit Cron & Queue Manager,https://github.com/kramkit/module-cron-queue-manager,"Trace missed Magento cron jobs and stalled queue consumers, inspect RabbitMQ or ActiveMQ Artemis backlogs and review recovery options."
 Extensions,,MageSpecialist CodeMonkey,https://github.com/magespecialist/m2-MSP_CodeMonkey,Magento 2 code generator
 Extensions,,MageSpecialist DevTools for Magento 2,https://github.com/magespecialist/m2-MSP_DevTools,intended to be used with [MSP Chrome Toolbar](https://github.com/magespecialist/mage-chrome-toolbar)
 Extensions,,Mgt Developer Toolbar for Magento 2,https://github.com/mgtcommerce/Mgt_Developertoolbar,A dev toolbar that shows all important information for performance optimization and Magento development.
